@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+venv/
+
+# Dataset cache
+data/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
